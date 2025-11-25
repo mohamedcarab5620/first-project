@@ -1,0 +1,68 @@
+/* input{
+  width: 390px;
+  height: 70px;
+  border-radius: 30px;
+  padding-left: 30px;
+  font-size: 2em;
+  border: 3px solid green;
+  outline-color: red;
+}
+label{
+  font-size: 3em;
+  font-weight: 900;
+} */
+ .form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+ }
+ form{
+  background-color: rgb(24, 138, 113);
+  padding: 20px;
+  width: 35%;
+  height: 250px;
+  border: 20px;
+  border-radius: 30px;
+ }
+.names{
+  display: flex;
+  justify-content: space-between;
+}
+ label{
+  margin-top: 30px;
+  font-size: 1.4em;
+  font-weight: 800;
+  color: white;
+}
+.names input{
+  width: 180px;
+  height: 25px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: rgb(205, 205, 204);
+  margin-top: 10px;
+  margin-bottom: 25px;
+  padding-left: 10px;
+  font-size: 0.9em;
+}
+#email{
+  width: 425px;
+  height: 25px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: rgb(205, 205, 204);
+  margin-top: 10px;
+  margin-bottom: 25px;
+  padding-left: 10px;
+  font-size: 0.9em;
+}
+#file::file-selector-button{
+  background-color: blue;
+  border: none;
+  border-radius: 20px;
+  width: 100px;
+  margin-top: 10px;
+}
